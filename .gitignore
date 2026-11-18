@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.rl
+*.rl.*
+*.auth-token
