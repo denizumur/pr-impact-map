@@ -41,3 +41,9 @@ tanımlanmış bir graf üzerinden çalışır.
 
 Planlama, kod yazımı, hata ayıklama ve dokümantasyon için ChatGPT kullanıldı.
 Demo yerel ortamda çalıştırılıp doğrulandı.
+
+## Relate Storage Mode
+
+The project uses Relate in single-file mode.
+The demo graph is stored in `run-demo.rl` and automatically
+created from `graph/seed.cypher` on the first run.
